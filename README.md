@@ -14,47 +14,47 @@
 ### Recent work:
 
 <a href="https://github.com/lumi2021/SharpNES">
-<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b14e53e.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b16319e.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/image-builder">
-<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b14e53f.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b16319e.svg" width="48%" />
 </a>
 
 <a href="https://github.com/tqlang/tq-compiler">
-<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b14e53f.svg" width="48%" />
+<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b16319e.svg" width="48%" />
 </a>
 
 <a href="https://github.com/tqlang/tq-compiler">
-<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b14e53f.svg" width="48%" />
+<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b16319e.svg" width="48%" />
 </a>
 
 ### AI-related:
 
 <a href="https://github.com/lumi2021/codecrafters-claude-code-csharp">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b14e540.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b16319f.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/ai-finetuning">
-<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b14e540.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b16319f.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021-silly-tools/computer-vision-toolbox">
-<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b14e540.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b16319f.svg" width="48%" />
 </a>
 
 ### Experiments and miscelaneous:
 
 <a href="https://github.com/lumi2021/codecrafters-shell-go">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b14e540.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b16319f.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/lumi-architecture-16">
-<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b14e541.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b1631a0.svg" width="48%" />
 </a>
 
 <a href="https://github.com/Anthragon/Distribution">
-<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b14e541.svg" width="48%" />
+<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b1631a0.svg" width="48%" />
 </a>
 
 ## About Me
@@ -105,13 +105,13 @@
 
 ### Github activity:
 
-- ✏️ Made 22 commits
+- ✏️ Made 31 commits
 - 🎉 Merged pull request [#5](https://github.com/tqlang/tq-compiler/pull/5) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - 🎉 Merged pull request [#4](https://github.com/tqlang/tq-compiler/pull/4) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - 🎉 Merged pull request [#3](https://github.com/tqlang/tq-compiler/pull/3) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - 🎉 Merged pull request [#2](https://github.com/tqlang/tq-compiler/pull/2) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - 🎉 Merged pull request [#1](https://github.com/tqlang/tq-compiler/pull/1) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
-- ✏️ Made 39 commits
+- ✏️ Made 40 commits
 - ✏️ Made 25 commits
 - 🎉 Merged pull request [#1](https://github.com/lumi2021/ai-finetuning/pull/1) in [lumi2021/ai-finetuning](https://github.com/lumi2021/ai-finetuning)
 - ✏️ Made 25 commits
@@ -119,7 +119,7 @@
 ### Top languages (weekly):
 
 <p align="center">
-<img src="actions/cache/wakatime_weekly-langs-5_000000006b14e543.svg" />
+<img src="actions/cache/wakatime_weekly-langs-5_000000006b1631a1.svg" />
 </p>
 
 ## Beyound the Code
