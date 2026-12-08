@@ -14,47 +14,47 @@
 ### Recent work:
 
 <a href="https://github.com/lumi2021/SharpNES">
-<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b1788e5.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b190e67.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/image-builder">
-<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b1788e5.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b190e68.svg" width="48%" />
 </a>
 
 <a href="https://github.com/tqlang/tq-compiler">
-<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b1788e5.svg" width="48%" />
+<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b190e68.svg" width="48%" />
 </a>
 
 <a href="https://github.com/tqlang/tq-compiler">
-<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b1788e5.svg" width="48%" />
+<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b190e68.svg" width="48%" />
 </a>
 
 ### AI-related:
 
 <a href="https://github.com/lumi2021/codecrafters-claude-code-csharp">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b1788e6.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b190e69.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/ai-finetuning">
-<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b1788e7.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b190e69.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021-silly-tools/computer-vision-toolbox">
-<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b1788e7.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b190e6a.svg" width="48%" />
 </a>
 
 ### Experiments and miscelaneous:
 
 <a href="https://github.com/lumi2021/codecrafters-shell-go">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b1788e7.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b190e6a.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/lumi-architecture-16">
-<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b1788e8.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b190e6a.svg" width="48%" />
 </a>
 
 <a href="https://github.com/Anthragon/Distribution">
-<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b1788e8.svg" width="48%" />
+<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b190e6b.svg" width="48%" />
 </a>
 
 ## About Me
@@ -105,6 +105,7 @@
 
 ### Github activity:
 
+- ✏️ Made 1 commit
 - ✏️ Made 34 commits
 - 🎉 Merged pull request [#5](https://github.com/tqlang/tq-compiler/pull/5) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - 🎉 Merged pull request [#4](https://github.com/tqlang/tq-compiler/pull/4) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
@@ -114,12 +115,11 @@
 - ✏️ Made 40 commits
 - ✏️ Made 25 commits
 - 🎉 Merged pull request [#1](https://github.com/lumi2021/ai-finetuning/pull/1) in [lumi2021/ai-finetuning](https://github.com/lumi2021/ai-finetuning)
-- ✏️ Made 25 commits
 
 ### Top languages (weekly):
 
 <p align="center">
-<img src="actions/cache/wakatime_weekly-langs-5_000000006b1788ea.svg" />
+<img src="actions/cache/wakatime_weekly-langs-5_000000006b190e6c.svg" />
 </p>
 
 ## Beyound the Code
@@ -136,32 +136,32 @@ All widgets in this page are updated daily and powered by
 #### Recent games
 
 <p>
+<a href="https://store.steampowered.com/app/2134320" target="_blank">
+<picture>
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-2134320-0000000b-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-2134320-0000000b-wide_000000006b23c49c.svg" />
+<img style="max-width: 100%;" alt="ENA: Dream BBQ" />
+</picture>
+</a>
+<a href="https://store.steampowered.com/app/427520" target="_blank">
+<picture>
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-427520-00000034-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-427520-00000034-wide_000000006b23c49c.svg" />
+<img style="max-width: 100%;" alt="Factorio" />
+</picture>
+</a>
 <a href="https://store.steampowered.com/app/335240" target="_blank">
 <picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-335240-00000001-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-335240-00000001-wide_000000006b17a9d1.svg" />
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-335240-00000001-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-335240-00000001-wide_000000006b23c49c.svg" />
 <img style="max-width: 100%;" alt="Transformice" />
 </picture>
 </a>
 <a href="https://store.steampowered.com/app/1353300" target="_blank">
 <picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1353300-000001d5-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1353300-000001d5-wide_000000006b17a9d1.svg" />
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1353300-000001d5-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1353300-000001d5-wide_000000006b23c49c.svg" />
 <img style="max-width: 100%;" alt="Idle Slayer – Incremental RPG" />
-</picture>
-</a>
-<a href="https://store.steampowered.com/app/1604000" target="_blank">
-<picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1604000-00000003-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1604000-00000003-wide_000000006b17a9d1.svg" />
-<img style="max-width: 100%;" alt="Milk outside a bag of milk outside a bag of milk" />
-</picture>
-</a>
-<a href="https://store.steampowered.com/app/431730" target="_blank">
-<picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-431730-00000000-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-431730-00000000-wide_000000006b17a9d1.svg" />
-<img style="max-width: 100%;" alt="Aseprite" />
 </picture>
 </a>
 </p>
@@ -176,29 +176,29 @@ All widgets in this page are updated daily and powered by
 <p>
 <a href="https://store.steampowered.com/app/1289310" target="_blank">
 <picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1289310-0000000a-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1289310-0000000a-wide_000000006b17a9d1.svg" />
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1289310-0000000a-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1289310-0000000a-wide_000000006b23c49c.svg" />
 <img style="max-width: 100%;" alt="Helltaker" />
 </picture>
 </a>
 <a href="https://store.steampowered.com/app/433340" target="_blank">
 <picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-433340-00000039-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-433340-00000039-wide_000000006b17a9d1.svg" />
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-433340-00000039-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-433340-00000039-wide_000000006b23c49c.svg" />
 <img style="max-width: 100%;" alt="Slime Rancher" />
 </picture>
 </a>
 <a href="https://store.steampowered.com/app/255520" target="_blank">
 <picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-255520-00000002-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-255520-00000002-wide_000000006b17a9d1.svg" />
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-255520-00000002-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-255520-00000002-wide_000000006b23c49c.svg" />
 <img style="max-width: 100%;" alt="Viscera Cleanup Detail: Shadow Warrior" />
 </picture>
 </a>
 <a href="https://store.steampowered.com/app/1997680" target="_blank">
 <picture>
-<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1997680-0000003a-thin_000000006b17a9d1.svg" />
-<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1997680-0000003a-wide_000000006b17a9d1.svg" />
+<source media="(max-width: 1061px)" width="24%" srcset="actions/cache/steam_gamecard-1997680-0000003a-thin_000000006b23c49c.svg" />
+<source media="(min-width: 1061px)" width="49%" srcset="actions/cache/steam_gamecard-1997680-0000003a-wide_000000006b23c49c.svg" />
 <img style="max-width: 100%;" alt="REFLEXIA Prototype ver." />
 </picture>
 </a>
