@@ -12,10 +12,10 @@ I'm Camila, a 19 y old programming enthusiast :)
 (be aware that some of those may be still in development)
 
 ### Recent work:
-<github-repo path="lumi-nya/SharpNES" style="width: 48%" />
-<github-repo path="lumi-nya/image-builder" style="width: 48%" />
+<github-repo path="lumi2021/SharpNES" style="width: 48%" />
+<github-repo path="lumi2021/image-builder" style="width: 48%" />
 <github-repo path="tqlang/tq-compiler" style="width: 48%" />
-<github-repo path="tqlang/tq-compiler" style="width: 48%" />
+<github-repo path="lumi2021-silly-workflows/markdown-plus" style="width: 48%" />
 
 
 ### AI-related:
