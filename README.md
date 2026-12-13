@@ -26,7 +26,7 @@
 </a>
 
 <a href="https://github.com/lumi2021-silly-workflows/markdown-plus">
-<img src="actions/cache/github_github-repository-lumi2021-silly-workflows-markdown-plus_000000006b1dd0c6.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-workflows-markdown-plus_000000006b1fbf08.svg" width="48%" />
 </a>
 
 ### AI-related:
