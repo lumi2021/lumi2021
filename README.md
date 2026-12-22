@@ -14,47 +14,47 @@
 ### Recent work:
 
 <a href="https://github.com/lumi2021/SharpNES">
-<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b29e029.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b2b47a6.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/image-builder">
-<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b29e029.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b2b47a6.svg" width="48%" />
 </a>
 
 <a href="https://github.com/tqlang/tq-compiler">
-<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b29e02a.svg" width="48%" />
+<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b2b47a7.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021-silly-workflows/markdown-plus">
-<img src="actions/cache/github_github-repository-lumi2021-silly-workflows-markdown-plus_000000006b29e02a.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-workflows-markdown-plus_000000006b2b47a7.svg" width="48%" />
 </a>
 
 ### AI-related:
 
 <a href="https://github.com/lumi2021/codecrafters-claude-code-csharp">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b29e02a.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b2b47a7.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/ai-finetuning">
-<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b29e02b.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b2b47a8.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021-silly-tools/computer-vision-toolbox">
-<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b29e02b.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b2b47a8.svg" width="48%" />
 </a>
 
 ### Experiments and miscelaneous:
 
 <a href="https://github.com/lumi2021/codecrafters-shell-go">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b29e02c.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b2b47a8.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/lumi-architecture-16">
-<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b29e02c.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b2b47a9.svg" width="48%" />
 </a>
 
 <a href="https://github.com/Anthragon/Distribution">
-<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b29e02d.svg" width="48%" />
+<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b2b47a9.svg" width="48%" />
 </a>
 
 ## About Me
@@ -105,6 +105,7 @@
 
 ### Github activity:
 
+- ✏️ Made 1 commit
 - ✏️ Made 3 commits
 - ✏️ Made 12 commits
 - ✏️ Made 34 commits
@@ -114,12 +115,11 @@
 - 🎉 Merged pull request [#2](https://github.com/tqlang/tq-compiler/pull/2) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - 🎉 Merged pull request [#1](https://github.com/tqlang/tq-compiler/pull/1) in [tqlang/tq-compiler](https://github.com/tqlang/tq-compiler)
 - ✏️ Made 40 commits
-- ✏️ Made 25 commits
 
 ### Top languages (weekly):
 
 <p align="center">
-<img src="actions/cache/wakatime_weekly-langs-5_000000006b29e02e.svg" />
+<img src="actions/cache/wakatime_weekly-langs-5_000000006b2b47aa.svg" />
 </p>
 
 ## Beyound the Code
