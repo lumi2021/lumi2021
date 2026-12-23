@@ -14,47 +14,47 @@
 ### Recent work:
 
 <a href="https://github.com/lumi2021/SharpNES">
-<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b2b47a6.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-SharpNES_000000006b2c8f03.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/image-builder">
-<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b2b47a6.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-image-builder_000000006b2c8f03.svg" width="48%" />
 </a>
 
 <a href="https://github.com/tqlang/tq-compiler">
-<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b2b47a7.svg" width="48%" />
+<img src="actions/cache/github_github-repository-tqlang-tq-compiler_000000006b2c8f04.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021-silly-workflows/markdown-plus">
-<img src="actions/cache/github_github-repository-lumi2021-silly-workflows-markdown-plus_000000006b2b47a7.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-workflows-markdown-plus_000000006b2c8f04.svg" width="48%" />
 </a>
 
 ### AI-related:
 
 <a href="https://github.com/lumi2021/codecrafters-claude-code-csharp">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b2b47a7.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-claude-code-csharp_000000006b2c8f04.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/ai-finetuning">
-<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b2b47a8.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-ai-finetuning_000000006b2c8f05.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021-silly-tools/computer-vision-toolbox">
-<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b2b47a8.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-silly-tools-computer-vision-toolbox_000000006b2c8f05.svg" width="48%" />
 </a>
 
 ### Experiments and miscelaneous:
 
 <a href="https://github.com/lumi2021/codecrafters-shell-go">
-<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b2b47a8.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-codecrafters-shell-go_000000006b2c8f05.svg" width="48%" />
 </a>
 
 <a href="https://github.com/lumi2021/lumi-architecture-16">
-<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b2b47a9.svg" width="48%" />
+<img src="actions/cache/github_github-repository-lumi2021-lumi-architecture-16_000000006b2c8f06.svg" width="48%" />
 </a>
 
 <a href="https://github.com/Anthragon/Distribution">
-<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b2b47a9.svg" width="48%" />
+<img src="actions/cache/github_github-repository-Anthragon-Distribution_000000006b2c8f06.svg" width="48%" />
 </a>
 
 ## About Me
@@ -119,7 +119,7 @@
 ### Top languages (weekly):
 
 <p align="center">
-<img src="actions/cache/wakatime_weekly-langs-5_000000006b2b47aa.svg" />
+<img src="actions/cache/wakatime_weekly-langs-5_000000006b2c8f07.svg" />
 </p>
 
 ## Beyound the Code
